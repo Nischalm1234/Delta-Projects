@@ -7,4 +7,4 @@ HTML
 CSS
 JavaScript
 
-API used :https://api.openweathermap.org/data/2.5/weather?units=metric&appid=76bd1fce4d33d3d2759bd39e0b96faad&q=
+API used :https://api.openweathermap.org/data/2.5/weather?units=metric&appid=76bd1fce4d33d3d2759bd39e0b96faad&q=This is a new feature update.
